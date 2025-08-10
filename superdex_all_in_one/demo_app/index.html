@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>SuperDEX Demo App</title><link rel='stylesheet' href='../styles.css'></head><body>
+<header class="topbar"><div class="brand"><div class="mark">S</div><div class="title">SuperDEX Demo</div></div><nav class="nav"></nav><div style="margin-right:18px"><button id="logout" class="btn outline">Log out</button></div></header>
+<main class="container">
+  <section class="card"><h2>Trading Dashboard</h2><div class="tradeGrid">
+    <div class="card small"><h3>Order Book</h3><pre id="orderbook">Connecting...</pre></div>
+    <div class="card small"><h3>Chart</h3><div id="chart">[Candles Demo]</div></div>
+  </div>
+  <div class="card"><h3>Create Order</h3><label>Pair <select id="pair"><option>SDX/ETH</option></select></label><label>Amount <input id="amt" type="number" value="1"></label><label>Price <input id="price" type="number" value="0.068" step="0.0001"></label><button id="place" class="btn">Place Order</button><div id="result" class="muted"></div></div>
+  <div class="card"><h3>Wallet</h3><div id="walletInfo"></div></div>
+</section>
+</main>
+<script src="app.js"></script></body></html>

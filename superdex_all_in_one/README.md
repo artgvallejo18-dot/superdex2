@@ -1,0 +1,1 @@
+SuperDEX All-in-one demo. Run demo by opening index.html in a static server or deploy the folder to a hosting provider. This is a demo; no real funds involved. See earlier README for full deployment steps.
